@@ -1,4 +1,4 @@
-##Algunas recomendaciones de uso.
+## Algunas recomendaciones de uso.
 
 **1.Referencia para Usuario Final**
 
