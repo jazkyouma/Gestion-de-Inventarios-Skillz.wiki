@@ -3,7 +3,8 @@
 ### Ambiente de Desarrollo
 1. **Clonar el repositorio:**
    git clone https://github.com/jazkyouma/Gestion-de-Inventarios-Skillz.git
-   cd Gestion-de-Inventarios-Skillz
+   
+cd Gestion-de-Inventarios-Skillz
 
 2. **Abrir el proyecto en IntelliJ IDEA:**
 
