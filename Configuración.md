@@ -5,12 +5,12 @@
 - Archivo config.properties:
 Contiene parámetros de conexión a la base de datos, umbrales de alertas, etc.
 
-properties
-Copiar
-Editar
 db.url=jdbc:mysql://localhost:3306/inventario
+
 db.user=jaz
+
 db.password=zlliks001
+
 alert.threshold.default=5
 
 **2. Configuración de Requerimientos**
